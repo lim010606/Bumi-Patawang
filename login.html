@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bumi Patawang | Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page">
+  <main class="login-shell">
+    <section class="login-visual">
+      <a class="brand" href="index.html"><img class="brand-logo" src="images/logo.png" alt="Logo Bumi Patawang"><span><strong>Bumi Patawang</strong><small>Dari Desa Patawang Untuk Dunia</small></span></a>
+      <img src="images/kolase 2.png" alt="Ilustrasi pertanian dan hasil bumi Patawang">
+      <h1>Belanja hasil bumi desa dengan mudah</h1>
+      <p>Masuk untuk menyimpan keranjang, melihat riwayat pesanan, dan mendukung produk lokal Patawang.</p>
+    </section>
+    <section class="auth-card">
+      <div class="auth-tabs">
+        <button class="active" data-auth-tab="login">Login</button>
+        <button data-auth-tab="register">Registrasi</button>
+      </div>
+      <form class="auth-form active" data-auth-panel="login">
+  <h2>Masuk Akun</h2>
+
+  <label>
+    Email
+    <input id="loginEmail" type="email" required>
+  </label>
+
+  <label>
+    Password
+    <input id="loginPassword" type="password" required>
+  </label>
+
+  <button class="btn primary" type="submit">
+    Login
+  </button>
+</form>
+      <form class="auth-form" data-auth-panel="register">
+  <h2>Buat Akun Baru</h2>
+
+  <label>
+    Nama lengkap
+    <input id="registerName" type="text" placeholder="Nama pengguna" required>
+  </label>
+
+  <label>
+    Email
+    <input id="registerEmail" type="email" placeholder="nama@email.com" required>
+  </label>
+
+  <label>
+    Password
+    <input id="registerPassword" type="password" placeholder="Buat password" required>
+  </label>
+
+  <button class="btn primary" type="submit">
+    Registrasi
+  </button>
+</form>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

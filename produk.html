@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bumi Patawang | Produk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="brand" href="index.html"><img class="brand-logo" src="images/logo.png" alt="Logo Bumi Patawang"><span><strong>Bumi Patawang</strong><small>Marketplace Desa</small></span></a>
+      <button class="nav-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+      <div class="nav-menu">
+        <a href="index.html">Beranda</a>
+        <a class="active" href="produk.html">Produk</a>
+        <a href="kalender-panen.html">Kalender Panen</a>
+        <a href="tentang-desa.html">Tentang Desa</a>
+        <a href="akun.html">Akun</a>
+        <a class="cart-pill" href="akun.html#cart">Keranjang <span data-cart-count>0</span></a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="page-hero compact">
+      <p class="eyebrow">Katalog produk</p>
+      <h1>Hasil bumi segar dari Patawang</h1>
+      <p>Cari produk pertanian, perkebunan, perikanan, dan peternakan desa.</p>
+    </section>
+
+    <section class="section">
+      <div class="toolbar">
+        <label class="search-box">
+          <span>Cari</span>
+          <input type="search" id="searchInput" placeholder="Nama produk...">
+        </label>
+        <div class="filter-buttons" aria-label="Filter kategori">
+          <button class="filter-btn active" data-category="Semua">Semua</button>
+          <button class="filter-btn" data-category="Pertanian">Pertanian</button>
+          <button class="filter-btn" data-category="Perkebunan">Perkebunan</button>
+          <button class="filter-btn" data-category="Perikanan">Perikanan</button>
+          <button class="filter-btn" data-category="Peternakan">Peternakan</button>
+          <button class="filter-btn" data-category="Kerajinan">Kerajinan</button>
+          <button class="filter-btn" data-category="UMKM">UMKM</button>
+        </div>
+      </div>
+      <div class="product-grid" id="productList"></div>
+    </section>
+  </main>
+  <footer class="footer simple-footer">
+    <p>© 2026 Bumi Patawang · Desa Patawang, Sumba Timur</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bumi Patawang | Kalender Panen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="brand" href="index.html"><img class="brand-logo" src="images/logo.png" alt="Logo Bumi Patawang"><span><strong>Bumi Patawang</strong><small>Kalender Panen</small></span></a>
+      <button class="nav-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+      <div class="nav-menu">
+        <a href="index.html">Beranda</a>
+        <a href="produk.html">Produk</a>
+        <a class="active" href="kalender-panen.html">Kalender Panen</a>
+        <a href="tentang-desa.html">Tentang Desa</a>
+        <a href="akun.html">Akun</a>
+        <a class="cart-pill" href="akun.html#cart">Keranjang <span data-cart-count>0</span></a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="page-hero compact harvest-hero">
+      <p class="eyebrow">Estimasi musiman</p>
+      <h1>Kalender Panen Desa Patawang</h1>
+      <p>Empat musim utama membantu pembeli melihat waktu ketersediaan produk unggulan desa.</p>
+    </section>
+    <section class="section">
+      <div class="season-grid">
+        <article class="season-card">
+          <img src="images/musim hujan.png" alt="Musim hujan">
+          <div class="season-body">
+            <span class="season-icon">☔</span>
+            <h2>Musim Hujan</h2>
+            <p class="season-date">Desember - Maret</p>
+            <p class="status available">Ketersediaan tinggi</p>
+            <ul><li>Padi</li><li>Jagung</li><li>Ikan Laut</li></ul>
+            <strong>Unggulan: Beras Premium Patawang</strong>
+          </div>
+        </article>
+        <article class="season-card">
+          <img src="images/awal kemarau.png" alt="Awal kemarau">
+          <div class="season-body">
+            <span class="season-icon">🌤</span>
+            <h2>Awal Kemarau</h2>
+            <p class="season-date">April - Juni</p>
+            <p class="status medium">Mulai panen bertahap</p>
+            <ul><li>Kacang Tanah</li><li>Cabai</li><li>Terong</li></ul>
+            <strong>Unggulan: Kacang Tanah</strong>
+          </div>
+        </article>
+        <article class="season-card">
+          <img src="images/musim kemarau.png" alt="Musim kemarau">
+          <div class="season-body">
+            <span class="season-icon">☀</span>
+            <h2>Musim Kemarau</h2>
+            <p class="season-date">Juli - September</p>
+            <p class="status available">Produk pesisir dominan</p>
+            <ul><li>Kelapa</li><li>Rumput Laut</li><li>Ikan Kombong</li></ul>
+            <strong>Unggulan: Rumput Laut</strong>
+          </div>
+        </article>
+        <article class="season-card">
+          <img src="images/musim peralihan.png" alt="Musim peralihan">
+          <div class="season-body">
+            <span class="season-icon">🍃</span>
+            <h2>Musim Peralihan</h2>
+            <p class="season-date">Oktober - November</p>
+            <p class="status medium">Ketersediaan menyesuaikan cuaca</p>
+            <ul><li>Padi</li><li>Kelapa</li><li>Cabai</li></ul>
+            <strong>Unggulan: Kelapa Hijau</strong>
+          </div>
+        </article>
+      </div>
+      <p class="note">Data kalender panen merupakan estimasi musiman dan dapat diperbarui sesuai data resmi desa.</p>
+    </section>
+  </main>
+  <footer class="footer simple-footer">
+    <p>© 2026 Bumi Patawang · Kalender panen dapat diperbarui berkala</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

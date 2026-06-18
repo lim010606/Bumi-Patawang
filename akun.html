@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bumi Patawang | Akun</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="brand" href="index.html"><img class="brand-logo" src="images/logo.png" alt="Logo Bumi Patawang"><span><strong>Bumi Patawang</strong><small>Akun Pembeli</small></span></a>
+      <button class="nav-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+      <div class="nav-menu">
+        <a href="index.html">Beranda</a>
+        <a href="produk.html">Produk</a>
+        <a href="kalender-panen.html">Kalender Panen</a>
+        <a href="tentang-desa.html">Tentang Desa</a>
+        <a class="active" href="akun.html">Akun</a>
+        <a class="cart-pill" href="akun.html#cart">Keranjang <span data-cart-count>0</span></a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="account-layout">
+      <aside class="profile-card">
+        <img src="images/profil.jpeg" alt="Foto profil pengguna">
+        <h1 id="profileName">ario</h1>
+        <p id="profileEmail">email@email.com</p>
+        <p>Jl. Desa Patawang, Sumba Timur</p>
+        <a class="btn primary" href="login.html">Logout</a>
+      </aside>
+      <section class="account-content">
+        <article class="info-panel">
+          <h2>Riwayat Pesanan</h2>
+          <div class="order-row"><span>Beras Premium Patawang</span><strong>Selesai</strong></div>
+          <div class="order-row"><span>Kelapa Hijau</span><strong>Dikirim</strong></div>
+          <div class="order-row"><span>Rumput Laut</span><strong>Diproses</strong></div>
+        </article>
+        <article class="info-panel" id="cart">
+  <h2>Keranjang Belanja</h2>
+
+  <div id="cartItems" class="cart-list"></div>
+
+  <div class="cart-total">
+    <span>Total</span>
+    <strong id="cartTotal">Rp0</strong>
+  </div>
+
+  <div class="payment-section">
+    <h3>Metode Pembayaran</h3>
+
+    <select id="paymentMethod">
+      <option value="">Pilih Metode Pembayaran</option>
+      <option value="Transfer Bank BRI">Transfer Bank BRI</option>
+      <option value="Transfer Bank BNI">Transfer Bank BNI</option>
+      <option value="Transfer Bank Mandiri">Transfer Bank Mandiri</option>
+      <option value="DANA">DANA</option>
+      <option value="OVO">OVO</option>
+      <option value="GoPay">GoPay</option>
+      <option value="COD">Bayar di Tempat (COD)</option>
+    </select>
+
+    <div id="paymentInfo"></div>
+  </div>
+
+  <button class="btn primary checkout-btn">
+    Checkout
+  </button>
+</article>
+      </section>
+    </section>
+  </main>
+  <footer class="footer simple-footer">
+    <p>© 2026 Bumi Patawang · Akun pembeli</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bumi Patawang | Beranda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="brand" href="index.html" aria-label="Bumi Patawang">
+        <img class="brand-logo" src="images/logo.png" alt="Logo Bumi Patawang">
+        <span>
+          <strong>Bumi Patawang</strong>
+          <small>Cita Rasa Nusantara</small>
+        </span>
+      </a>
+      <button class="nav-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+      <div class="nav-menu">
+        <a class="active" href="index.html">Beranda</a>
+        <a href="produk.html">Produk</a>
+        <a href="kalender-panen.html">Kalender Panen</a>
+        <a href="tentang-desa.html">Tentang Desa</a>
+        <a href="akun.html">Akun</a>
+        <a class="cart-pill" href="akun.html#cart">Keranjang <span data-cart-count>0</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Marketplace hasil bumi Desa Patawang</p>
+        <h1>Dari Desa Patawang Untuk Dunia</h1>
+        <p>Bumi Patawang mempertemukan hasil pertanian, perkebunan, peternakan, dan perikanan lokal dengan pembeli yang lebih luas.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="produk.html">Jelajahi Sekarang</a>
+          <a class="btn ghost" href="tentang-desa.html">Tentang Desa</a>
+        </div>
+      </div>
+      <div class="hero-collage" aria-label="Kolase produk unggulan">
+        <img class="collage-main" src="images/kolase 2.png" alt="Lanskap pertanian dan pesisir Desa Patawang">
+        <div class="mini-grid">
+          <img src="images/beras.jpg" alt="Beras Premium Patawang">
+          <img src="images/kelapa segar.png" alt="Kelapa Hijau">
+          <img src="images/rumput laut.png" alt="Rumput Laut">
+          <img src="images/ikan asin.png" alt="Ikan Kombong Asin">
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-section">
+      <div class="stat-card"><strong>61,9 km²</strong><span>Luas Wilayah</span></div>
+      <div class="stat-card"><strong>10,3 km</strong><span>Garis Pantai</span></div>
+      <div class="stat-card"><strong>Pertanian</strong><span>Padi, jagung, kacang</span></div>
+      <div class="stat-card"><strong>Perikanan</strong><span>Ikan dan rumput laut</span></div>
+      <div class="stat-card"><strong>Perkebunan</strong><span>Kelapa dan cabai</span></div>
+      <div class="stat-card"><strong>Peternakan</strong><span>Ayam, telur, kambing</span></div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Pilihan terbaik</p>
+        <h2>Produk Unggulan</h2>
+        <a href="produk.html">Lihat semua</a>
+      </div>
+      <div class="product-grid" data-featured-products></div>
+    </section>
+
+    <section class="section split-band">
+      <div>
+        <p class="eyebrow">Potensi desa</p>
+        <h2>Hasil bumi pesisir yang tumbuh dari kerja masyarakat lokal</h2>
+        <p>Produk Bumi Patawang dipilih dari sektor unggulan desa: sawah, kebun kelapa, tambak rumput laut, hasil laut, dan peternakan rumah tangga.</p>
+      </div>
+      <img src="images/desa.png" alt="Ilustrasi suasana Desa Patawang">
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Baru tersedia</p>
+        <h2>Produk Terbaru</h2>
+      </div>
+      <div class="product-grid" data-latest-products></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <a class="brand footer-brand" href="index.html"><img class="brand-logo" src="images/logo.png" alt="Logo Bumi Patawang"><strong>Bumi Patawang</strong></a>
+      <p>Marketplace hasil bumi dan media promosi potensi Desa Patawang, Sumba Timur.</p>
+    </div>
+    <div>
+      <h3>Alamat</h3>
+      <p>Desa Patawang, Kabupaten Sumba Timur, Nusa Tenggara Timur</p>
+    </div>
+    <div>
+      <h3>Kontak</h3>
+      <p>Telepon: 0812-0000-2026<br>Email: info@bumipatawang.id</p>
+      <p class="socials">Instagram · Facebook · WhatsApp</p>
+    </div>
+    <p class="copyright">© 2026 Bumi Patawang. Semua hak cipta dilindungi.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
